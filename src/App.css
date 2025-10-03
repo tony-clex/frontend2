@@ -193,3 +193,111 @@ a {
     width: 100%;
   }
 }
+/* Home Page Layout */
+.home-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;  /* vertical center */
+  justify-content: center; /* horizontal center */
+  padding: 2rem;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #f9f9ff, #ffffff);
+  color: #333;
+}
+
+/* Content box */
+.home-page .content {
+  max-width: 850px; /* bigger box */
+  width: 100%;
+  background: #fff;
+  padding: 4rem 3rem; /* larger padding */
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+/* Heading */
+.home-page h1 {
+  font-size: 3.5rem; /* bigger heading */
+  font-weight: 900;
+  margin-bottom: 1.2rem;
+  color: #6a0dad;
+}
+
+.home-page p {
+  font-size: 1.4rem; /* bigger paragraph */
+  color: #555;
+  margin-bottom: 3rem;
+  line-height: 1.8;
+}
+
+/* Button group */
+.home-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+/* Button base */
+.btn {
+  display: inline-block;
+  padding: 1rem 2.5rem;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* Variants */
+.btn.primary {
+  background-color: #6a0dad;
+  color: #fff;
+}
+
+.btn.primary:hover {
+  background-color: #520083;
+}
+
+.btn.secondary {
+  background-color: #f3f0fa;
+  color: #6a0dad;
+  border: 2px solid #6a0dad;
+}
+
+.btn.secondary:hover {
+  background-color: #ebe4f7;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid #6a0dad;
+  color: #6a0dad;
+}
+
+.btn.outline:hover {
+  background: #f9f9ff;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .home-page .content {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .home-page h1 {
+    font-size: 2.4rem;
+  }
+
+  .home-page p {
+    font-size: 1.1rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

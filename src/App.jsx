@@ -8,6 +8,7 @@ import CreateSession from './pages/CreateSession/CreateSession';
 import JoinSession from './pages/JoinSession/JoinSession';
 import SessionDetails from './pages/SessionDetails/SessionDetails';
 import ParticipantSession from './pages/participantsession/ParticipantPoll';
+import Home from './pages/Home/Home';   // ✅ make sure this import exists
 import './App.css';
 
 function App() {
@@ -21,9 +22,10 @@ function App() {
       <Routes>
         {!token ? (
           <>
+            <Route path="/" element={<Home />} />   {/* ✅ Home route */}
             <Route path="/login" element={<Login onLogin={handleLogin} />} />
             <Route path="/register" element={<Register />} />
-            <Route path="*" element={<Navigate to="/login" />} />
+            <Route path="*" element={<Navigate to="/" />} />
           </>
         ) : (
           <>

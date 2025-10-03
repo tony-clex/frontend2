@@ -1,29 +1,128 @@
+/* Page Layout */
 .join-session {
-  padding: 2rem;
-  background-color: white;
-  color: purple;
-  min-height: 80vh;
+  min-height: 100vh;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #f9f9ff, #ffffff);
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.join-session input {
-  padding: 0.5rem;
-  border-radius: 4px;
-  border: 1px solid purple;
-  margin-bottom: 0.5rem;
-  display: block;
+/* Form Styling */
+.join-session form {
+  background: #fff;
+  padding: 3rem 2.5rem;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
   width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  opacity: 0;
+  animation: fadeInUp 0.6s forwards 0.1s;
 }
 
-.join-session button {
-  padding: 0.5rem 1rem;
-  border: none;
-  border-radius: 4px;
-  background-color: purple;
-  color: white;
+/* Form Heading */
+.join-session form h2 {
+  font-size: 2.5rem;
+  color: #6a0dad;
+  margin-bottom: 2rem;
+  font-weight: 900;
+  text-align: center;
+}
+
+/* Inputs */
+.join-session form input {
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.join-session form input:focus {
+  outline: none;
+  border-color: #6a0dad;
+  box-shadow: 0 0 6px rgba(106, 13, 173, 0.25);
+}
+
+/* Button Styling */
+.join-session form button {
+  background-color: purple; /* standard app blue */
+  color: #fff;
+  padding: 0.9rem 2rem;
+  border: 2px solid puple;
+  border-radius: 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
   cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s, transform 0.2s;
+  margin-bottom: 1rem;
+  opacity: 0;
+  animation: fadeInUp 0.6s forwards 0.3s;
 }
 
-.message {
-  color: red;
+.join-session form button:hover {
+  background-color: #6a0dad;;
+  border-color: #6a0dad;;
+  transform: translateY(-2px);
+}
+
+.join-session form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Message */
+.join-session .message {
+  font-weight: bold;
+  font-size: 1rem;
   margin-top: 0.5rem;
+  text-align: center;
+}
+
+.join-session .message.success {
+  color: green;
+}
+
+.join-session .message.error {
+  color: red;
+}
+
+/* Animation Keyframes */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .join-session {
+    padding: 2rem 1rem;
+  }
+
+  .join-session form {
+    padding: 2rem 1.5rem;
+  }
+
+  .join-session form h2 {
+    font-size: 2rem;
+  }
+
+  .join-session form button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.8rem 1.5rem;
+  }
 }

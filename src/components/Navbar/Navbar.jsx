@@ -16,7 +16,7 @@ const Navbar = () => {
 
   return (
     <nav className="navbar">
-      <h1 className="logo">PollApp</h1>
+      <h1 className="logo">JT POLLS</h1>
       <ul className="nav-links">
         {token ? (
           <>
